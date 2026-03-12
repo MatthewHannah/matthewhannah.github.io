@@ -1,0 +1,22 @@
+title: Scratchpad
+description: Notes on things
+baseurl: ""
+url: "https://matthewhannah.github.io"
+
+# Build settings
+markdown: kramdown
+theme: minima
+
+minima:
+  skin: classic
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
