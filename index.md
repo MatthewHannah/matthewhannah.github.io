@@ -3,4 +3,4 @@ layout: home
 title: Home
 ---
 
-More to come
+A place for me to note things I am working on.

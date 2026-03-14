@@ -9,6 +9,9 @@ theme: minima
 
 minima:
   skin: classic
+  nav_pages:
+    - fmradio/index.md
+    - about.md
 
 # Plugins
 plugins:
