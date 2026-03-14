@@ -7,6 +7,10 @@ url: "https://matthewhannah.github.io"
 markdown: kramdown
 theme: minima
 
+header_pages:
+  - fmradio/index.md
+  - about.md
+
 minima:
   skin: classic
   nav_pages:
